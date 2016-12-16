@@ -9,3 +9,5 @@ We need contributors to help us to add crawled data from various anime sites to 
 Our search engine is powered by XML Parser, Tablesorter.JS & JQuery currently. Help me to improve this search engine.
 
 Email : snrg97@protonmail.com
+
+Project Release Under MIT License
