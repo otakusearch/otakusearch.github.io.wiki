@@ -8,6 +8,8 @@ We need contributors to help us to add crawled data from various anime sites to 
 
 Our search engine is powered by XML Parser, Tablesorter.JS & JQuery currently. Help me to improve this search engine.
 
+We do not endorse any link shown on this site. For removal email the creator SNRG97
+
 Contributer : Siddhanta Manna (siddhantamanna512@gmail.com)
 
 Email : snrg97@protonmail.com
