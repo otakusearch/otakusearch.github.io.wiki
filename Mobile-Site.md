@@ -5,3 +5,6 @@ Date : 24th December 2016
 
 ***
 The system work on javascript to detect the device resolution and show appropriate page.
+We have added RWD to the mobile site to do correct implementation and show page in well to look way.
+We have used CSS media queries for rows and column divisioning of the page to make it responsive.
+
